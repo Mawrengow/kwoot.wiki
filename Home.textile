@@ -1,6 +1,8 @@
 <h1> Process report – Web app from scratch </h1>
 
-This is my process report for the project Web App from Scratch. In this documentation, I will be detailing my process as I work on creating a web application. This project will involve designing and implementing the application's front-end, as well as testing and deploying the final product. Throughout this Wiki, I will be sharing my progress, and solutions as I work towards building a  web app. I hope you will find this documentation informative and engaging, and perhaps even learn something new.
+This is my process report for the project Web App from Scratch. In this documentation, I will be detailing my process as I work on creating a web application. This project will involve designing and implementing the application's front-end, as well as testing and deploying the final product. 
+
+Throughout this Wiki, I will be sharing my progress, and solutions as I work towards building a  web app. I hope you will find this documentation informative and engaging, and perhaps even learn something new.
 
 
 !https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
