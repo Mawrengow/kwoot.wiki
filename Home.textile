@@ -6,3 +6,5 @@ Throughout this Wiki, I will be sharing my progress, and solutions as I work tow
 
 
 !https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
+
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/main.jpg!
