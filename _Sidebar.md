@@ -1,5 +1,5 @@
 ## Ideate
-1 &nbsp;[Titel 1]() <br>
+1 &nbsp;[Pagina 1](https://github.com/Marengd/kwoot/wiki/Pagina-1) <br>
 2 &nbsp;[Titel 2]() <br>
 3 &nbsp;[Titel 3]() <br>
 4 &nbsp;[Titel 4]() <br>
