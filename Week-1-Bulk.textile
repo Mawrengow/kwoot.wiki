@@ -2,31 +2,21 @@
 <p> This is the bulk of week 1, I will refine and organize this content at a later time. This week marked the start of the course after the introductory week. It has been an adjustment to work on two projects simultaneously, especially with completely new material. As a result, the focus has been on understanding the concepts and the coding process, and the documentation of the process will receive more attention and time in the future. </p>
 
 <h2>Chosen User Story<h2>
+<p>ik wou mijzelf graag uitdagen binnen een onderwerp waarin ik denk mijn creativiteit kwijt te kunnen. Vandaar dat ik heb gekozen voor de "quotes" User story. Alleen wou ik dit meer naar me toe trekken, door in plaats van quotes over digital designers. Quotes van Kanye West weer te geven. Door zijn opmerkingen wordt hij neergezet als een gekkie 🤪 . En zijn er genoeg websites waarop memes te vinden zijn van zijn uitspraken. Vandaar dat het mij een leuke uitdaging leek om een Single Web App te maken waarin ik hem en zijn uitspraken afbeeld zoals ik denk dat hij dat voor ogen zou hebben. Namelijk op een manier waarop de "creatieve god" die hij vindt dat hij is wordt weerspiegeld. </p>
 
-<p>
-ik wou mijzelf graag uitdagen binnen een onderwerp waarin ik denk mijn creativiteit kwijt te kunnen. Vandaar dat ik heb gekozen voor de "quotes" User story. Alleen wou ik dit meer naar me toe trekken, door in plaats van quotes over digital designers. Quotes van Kanye West weer te geven. Door zijn opmerkingen wordt hij neergezet als een gekkie 🤪 . En zijn er genoeg websites waarop memes te vinden zijn van zijn uitspraken. Vandaar dat het mij een leuke uitdaging leek om een Single Web App te maken waarin ik hem en zijn uitspraken afbeeld zoals ik denk dat hij dat voor ogen zou hebben. Namelijk op een manier waarop de "creatieve god" die hij vindt dat hij is wordt weerspiegeld.
-
-<h3> New User Story: </h3>
-
+<h2> New User Story: </h2>
 <p> As a Kanye West fan, I want to be able to show the world that Kanye West, in addition to his recent "controversial" statements, can be extremely inspiring. That's why I use a web app, where I can view his inspiring quotes. </p>
 
-<h3> Proces Bulk </h3>
+<h2> Proces Bulk </h2>
 
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week-1/inspo.png!
 
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week-1/hifi.png!
 
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week-1/wireflow1.png!
 
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week-1/wireflow2.png!
 
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
+<p> Ga er een mooi proces verslag van maken </p>
 
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
-
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
-
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
-
-!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/header.jpg!
 
