@@ -6,12 +6,16 @@
 3 &nbsp;[Titel 3]() <br>
 4 &nbsp;[Titel 4]() <br>
 5 &nbsp;[Titel 5]() <br>
+6 &nbsp;[Progress Discussion]() <br>
 
 ## Week 2,
 1&nbsp; [Implementing Hash Routing]() <br>
-1&nbsp; [Implementing ES Modules]() <br>
-1&nbsp; [Weekly Nerd 2]() <br>
-1&nbsp; [Progress Discussion]() <br>
+2&nbsp; [Implementing ES Modules]() <br>
+3&nbsp; [Wireflow Including States]() <br>
+4&nbsp; [Control Flow]() <br>
+5&nbsp; [Activity Diagram]() <br>
+3&nbsp; [Weekly Nerd 2]() <br>
+4&nbsp; [Progress Discussion]() <br>
 
 ## Week 3,
 
