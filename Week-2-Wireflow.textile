@@ -31,9 +31,7 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 
 <br>
 <br>
-<br>
-<br>
-<br>
+
 
 
 <h2> Low Fidelity </h2>
