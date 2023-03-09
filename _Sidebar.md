@@ -28,6 +28,3 @@
 3 &nbsp;&nbsp;[✵]() <br>
 4 &nbsp;&nbsp;[✵]() <br>
 5 &nbsp;&nbsp;[✵]() <br>
-
-## Archief,
-! &nbsp; [Tijdelijk proces week 1](https://github.com/Marengd/kwoot/wiki/Week-1-Bulk) <br>
