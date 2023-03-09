@@ -27,7 +27,7 @@
 <br>
 
 
-<h2> Creating My Own Story </h2>
+<h2> Writing My Own Story </h2>
 
 <h6>EN</h6>
 <p>Of all the User Stories, the User Story in which the user wants to gain inspiration by viewing quotes from designers spoke to me the most. However, I had little interest in quotes from designers, so I wanted to personalize this User Story more. After a short search on the internet, I came across an <a href="https://kanye.rest">API with quotes from Kanye West</a>. Based on that, I wrote the following User Story.</p>
