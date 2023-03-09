@@ -57,8 +57,50 @@ Code Snippet
 <br>
 <br>
 
+<h6>EN</h6>
+<p>Although we have now implemented 'hash routing' in our project, we are currently writing HTML in our JavaScript. We prefer to keep these separate. Therefore, we would like to set up the pages as .HTML files and refer to these pages in the 'hash routing'. This way, we don't write HTML in JavaScript but only indicate which page needs to be retrieved.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Hoewel we nu 'hash routing' hebben geïmplementeerd in ons project, schrijven we momenteel HTML in onze JavaScript. We geven er de voorkeur aan om deze gescheiden te houden. Daarom willen we de pagina's opzetten als .HTML-bestanden en deze pagina's verwijzen in de 'hash routing'. Op deze manier schrijven we geen HTML in JavaScript, maar geven we alleen aan welke pagina moet worden opgehaald.</p>
+
+<br>
+
+```
+
+Code Snippet
 
 
+```
+
+<br>
+<br>
+
+<h6>EN</h6>
+<p>By means of the above code, we are now able to separate HTML and JavaScript. The only drawback of the current 'hash routing' method is that it is unfavorable for our file structure. Currently, it is only possible to retrieve the HTML pages that are at the same level as the index.HTML. However, this is not ideal because we want to place these pages in a directory called 'pages', for example.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Door middel van de bovenstaande code kunnen we de HTML en JavaScript nu scheiden. Het enige nadeel van de huidige 'hash routing' methode is dat het nadelig is voor onze bestandsstructuur. Momenteel is het alleen mogelijk om de HTML-pagina's die zich op hetzelfde niveau als de index.HTML bevinden op te halen. Dit is echter niet ideaal, omdat we deze pagina's bijvoorbeeld in een map genaamd 'pages' willen plaatsen./p>
+
+<br>
+
+```
+
+Code Snippet
+
+
+```
+
+<h6>EN</h6>
+<p>With the modified code above, we have now implemented hash routing more efficiently in our web application. The essence remains the same, but we have made it easier to maintain.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Met de aangepaste code hierboven hebben we 'Hash routing' nu efficiënter geïmplementeerd in onze webapplicatie. De essentie blijft hetzelfde, maar we hebben het nu makkelijker gemaakt om te onderhouden./p>
 
 
 
