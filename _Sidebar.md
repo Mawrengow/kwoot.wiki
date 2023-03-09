@@ -4,11 +4,11 @@
 1 &nbsp;&nbsp;[Introduction]() <br>
 
 ## Week 2
-2 &nbsp;&nbsp;[User Story]() <br>
-3 &nbsp;&nbsp;[User Interface Design]() <br>
-4 &nbsp;&nbsp;[Wire Flow]() <br>
-5 &nbsp;&nbsp;[Weekly Nerd 1]() <br>
-6 &nbsp;&nbsp;[Progress Discussion 1]() <br>
+2 &nbsp;&nbsp;[User Story](https://github.com/Marengd/kwoot/wiki/Week-2-User-Story) <br>
+3 &nbsp;&nbsp;[User Interface Design](https://github.com/Marengd/kwoot/wiki/Week-2-User-Interface-Design) <br>
+4 &nbsp;&nbsp;[Wire Flow](https://github.com/Marengd/kwoot/wiki/Week-2-Wireflow) <br>
+5 &nbsp;&nbsp;[Weekly Nerd 1](https://github.com/Marengd/kwoot/wiki/Week-2-Weekly-Nerd-1) <br>
+6 &nbsp;&nbsp;[Progress Discussion 1](https://github.com/Marengd/kwoot/wiki/Week-2-Progress-Discussion) <br>
 
 ## Week 3
 1&nbsp;&nbsp;[Implementing Hash Routing]() <br>
