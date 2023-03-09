@@ -20,7 +20,9 @@
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>User Interface Design is een essentieel onderdeel van het proces om van een ontwerp naar een daadwerkelijk product te komen. Het is de visuele representatie van de interactie tussen een gebruiker en het product. Het vaststellen van een ontwerp is niet alleen van belang voor het aantrekkelijker maken van een product, maar geeft ook houvast aan Developers. Een duidelijk ontwerp laat visueel zien hoe alles eruit moet komen te zien, wat bijdraagt aan een gestroomlijnde ontwikkeling van het product. 
+
+Door middel van User Interface Design kunnen we de gebruikerservaring optimaliseren en zo een product creëren dat zowel functioneel als esthetisch aantrekkelijk is.</p>
 
 <br>
 
