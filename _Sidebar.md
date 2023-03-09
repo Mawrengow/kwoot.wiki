@@ -8,7 +8,7 @@
 3 &nbsp;&nbsp;[User Interface Design]() <br>
 4 &nbsp;&nbsp;[Wire Flow]() <br>
 5 &nbsp;&nbsp;[Weekly Nerd 1]() <br>
-6 &nbsp;&nbsp;[Progress Discussion]() <br>
+6 &nbsp;&nbsp;[Progress Discussion 1]() <br>
 
 ## Week 3
 1&nbsp;&nbsp;[Implementing Hash Routing]() <br>
@@ -17,7 +17,7 @@
 4&nbsp;&nbsp;[Control Flow]() <br>
 5&nbsp;&nbsp;[Activity Diagram]() <br>
 6&nbsp;&nbsp;[Weekly Nerd 2]() <br>
-7&nbsp;&nbsp;[Progress Discussion]() <br>
+7&nbsp;&nbsp;[Progress Discussion 2]() <br>
 
 ## Week 4
 1 &nbsp;&nbsp;[Recess]() <br>
