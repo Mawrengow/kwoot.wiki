@@ -27,38 +27,34 @@
 <br>
 
 
-<h2> Weekly Nerd 1, By [Insert Name] </h2>
+<h2> Weekly Nerd 1, By Susan Lau </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>In the upcoming edition of Weekly Nerd, I have the pleasure of being able to listen to the story of Susan Lau, an experienced back-end developer at Campspace.</p>
 
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>In deze editie van de Weekly Nerd heb ik het genoegen om te kunnen luisteren naar het verhaal van Susan Lau, een ervaren back- end developer bij Campspace.</p>
 
 <br>
 
 <h2> Weekly Nerd 1, Notes </h2>
 
 <h6>EN</h6>
-<p>Key points from the notes from the Weekly Nerd 2, given by Deanna Bosschert.</p>
+<p>Key points from the notes from the Weekly Nerd 2, given by Susan Lau</p>
 
 <br>
 
 <ul>
-    <li>Communication is the key.</li>
-    <li>Communication between Designer and Developer can be difficult.</li>
+    <li>Naming things is extremely difficult.</li>
+    <li>Name all the comments in English.</li>
 <br>
-    <li>Live as a Designer, responsive work on, for example, breakpoints.</li>
-    <li>Provide as a Designer, on how components behave.</li>
-    <li>Provide as a Designer, different file formats of images.</li>
-    <li>Provide as a Designer, the cut images on.</li>
-    <li>Tool Zeplin, consider for Hand-off in the future.</li>
-    <li>Tool Invision, combined with Tool Zeplin consider for Hand-off in the future.</li>
+    <li></li>
+    <li>Dev Tool, Elastic Search for advanced search functionality in systems.</li>
+    <li>Dev Tool, Symfony Framework, a robust and mature framework.</li>
 <br>
-    <li>Be as a Designer consistent in spacings.</li>
-    <li>Be as a Designer consistent in formats.</li>
+    <li>Dev Tip, Let the data do the work. Structure the HTML once.</li>
 </ul>
 
 <br>
@@ -69,29 +65,14 @@
 <br>
 
 <ul>
-    <li>Communicatie is de sleutel.</li>
-    <li>Communicatie tussen Designer en Developer, kan lastig zijn.</li>
+    <li>Het benoemen van dingen is extreem moeilijk.</li>
+    <li>Noem alle opmerkingen in het Engels.</li>
 <br>
-    <li>Lever als Designer, responsive werk op met bijvoorbeeld breakpoints.</li>
-    <li>Lever als Designer, op hoe componenten zich gedragen.</li>
-    <li>Lever als Designer, verschillende bestandsvormen op van afbeeldingen.</li>
-    <li>Lever als Designer, de bijgesneden afbeeldingen op</li>
-    <li>Tool Zeplin, overwegen voor Hand- off in de toekomst.</li>
-    <li>tool Invision, in combinatie met Tool Zeplin overwegen voor Hand- off in de toekomst.</li>
+    <li></li>
+    <li>Dev Tool, Elastic Search voor geavanceerde zoekfunctionaliteit in systemen.</li>
+    <li>Dev Tool, Symfony Framework, een robuust en volwassen framework.</li>
 <br>
-    <li>Wees als Designer consistent in afstanden.</li>
-    <li>Wees als Designer consistent in formaten.</li>
-</ul>
-
-<br>
-
-<ul>
-    <li>De praktijk verschilt enorm van je studie.</li>
-<br>
-    <li> De prioriteit van werk opleveren ligt hoog, vandaar dat niet alles 'perfect' kan zijn.</li>
-<br>
-    <li>Wees niet bang om feedback te ontvangen.</li>
-    <li>Maar wees ook niet bang om feedback te geven.</li>
+    <li>Dev Tip, Laat de data het werk doen. Structureer de HTML één keer.</li>
 </ul>
 
 <br>
