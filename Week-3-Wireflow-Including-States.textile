@@ -35,7 +35,7 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 <br>
 
 
-<h2> Implementing, Hash Routing </h2>
+<h2> Full Wireflow Kanye West, Quote Generator </h2>
 
 <h6>EN</h6>
 <p></p>
@@ -46,6 +46,83 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 <p></p>
 
 <br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<br>
+<br>
+<br>
+
+
+<h2> Loading State </h2>
+
+<h6>EN</h6>
+<p></p>
+
+<br>
+
+<h6>NL</h6>
+<p></p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<br>
+<br>
+<br>
+
+
+<h2> Error State </h2>
+
+<h6>EN</h6>
+<p></p>
+
+<br>
+
+<h6>NL</h6>
+<p></p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<br>
+<br>
+<br>
+<br>
+
+<h2> Emtpy State </h2>
+
+<h6>EN</h6>
+<p></p>
+
+<br>
+
+<h6>NL</h6>
+<p></p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<h2> Loading State </h2>
+
+<h6>EN</h6>
+<p>In addition to retrieving the data, typing out the retrieved quote is also a 'loading state'. After pressing the button, the quote is loaded, and the user has to wait until it is typed out.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Naast het ophalen van de gegevens is het uittypen van de opgehaalde quote ook een 'loading state'. Na het indrukken van de knop wordt de quote geladen, en moet de gebruiker wachten totdat deze quote is uitgetypt.</p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+
+
+
 
 
 
