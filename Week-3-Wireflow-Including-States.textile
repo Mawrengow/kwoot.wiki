@@ -38,12 +38,14 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 <h2> Full Wireflow Kanye West, Quote Generator </h2>
 
 <h6>EN</h6>
-<p></p>
+<p>Based on my wireframes and a previously designed wireflow, I have created a new wireflow that also includes the states. In the example below, you can see the entire wireflow that the user goes through and the states they can expect when navigating through this flow. After that, I will go through each flow individually.
+
+Revised: I have designed a wireflow based on my wireframes and a previous wireflow, which incorporates the states. In the example below, you can view the entire wireflow that the user will experience and the states that they can expect while navigating through this flow. Subsequently, I will discuss each flow individually.</p>
 
 <br>
 
 <h6>NL</h6>
-<p></p>
+<p>Op basis van mijn wireframes en een eerder ontworpen wireflow heb ik een nieuwe wireflow ontworpen die ook de states omvat. In het onderstaande voorbeeld kun je de gehele wireflow zien die de gebruiker doorloopt en de states die ze kunnen verwachten bij het navigeren door deze flow. Daarna zal ik elke flow individueel bespreken.</p>
 
 <br>
 
