@@ -28,7 +28,7 @@ Door middel van User Interface Design kunnen we de gebruikerservaring optimalise
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week_2/week_2_lo_and_hi_fi_wireframes.jpg!
 
 <br>
 <br>
