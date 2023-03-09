@@ -40,7 +40,24 @@
 <h2> Weekly Nerd 2, Notes </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>Key points from the notes from the Weekly Nerd 2, given by Deanna Bosschert.</p>
+
+<br>
+
+<ul>
+    <li>Communicatie is de sleutel.</li>
+    <li>Communicatie tussen Designer en Developer, kan lastig zijn.</li>
+<br>
+    <li>Lever als Designer, responsive werk op met bijvoorbeeld breakpoints.</li>
+    <li>Lever als Designer, op hoe componenten zich gedragen.</li>
+    <li>Lever als Designer, verschillende bestandsvormen op van afbeeldingen.</li>
+    <li>Lever als Designer, de bijgesneden afbeeldingen op</li>
+    <li>Tool Zeplin, overwegen voor Hand- off in de toekomst.</li>
+    <li>tool Invision, in combinatie met Tool Zeplin overwegen voor Hand- off in de toekomst.</li>
+<br>
+    <li>Wees als Designer consistent in afstanden.</li>
+    <li>Wees als Designer consistent in formaten.</li>
+</ul>
 
 <br>
 
