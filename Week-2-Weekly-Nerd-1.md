@@ -27,7 +27,7 @@
 <br>
 
 
-<h2> Weekly Nerd 2, By [Insert Name] </h2>
+<h2> Weekly Nerd 1, By [Insert Name] </h2>
 
 <h6>EN</h6>
 <p> </p>
@@ -39,7 +39,7 @@
 
 <br>
 
-<h2> Weekly Nerd 2, Notes </h2>
+<h2> Weekly Nerd 1, Notes </h2>
 
 <h6>EN</h6>
 <p>Key points from the notes from the Weekly Nerd 2, given by Deanna Bosschert.</p>
