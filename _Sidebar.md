@@ -14,7 +14,7 @@
 1&nbsp;&nbsp;[Implementing Hash Routing](https://github.com/Marengd/kwoot/wiki/Week-3-Implementing-Hash-Routing) <br>
 2&nbsp;&nbsp;[Implementing ES Modules](https://github.com/Marengd/kwoot/wiki/Week-3-Implementing-ES-Modules) <br>
 3&nbsp;&nbsp;[Wireflow Including States](https://github.com/Marengd/kwoot/wiki/Week-3-Wireflow-Including-States) <br>
-4&nbsp;&nbsp;[Control Flow]() <br>
+4&nbsp;&nbsp;[Control Flow](https://github.com/Marengd/kwoot/wiki/Week-3-Control-Flow) <br>
 5&nbsp;&nbsp;[Activity Diagram]() <br>
 6&nbsp;&nbsp;[Weekly Nerd 2](https://github.com/Marengd/kwoot/wiki/Week-3-Weekly-Nerd-2) <br>
 7&nbsp;&nbsp;[Progress Discussion 2](https://github.com/Marengd/kwoot/wiki/Week-3-Progress-Discussion-2) <br>
