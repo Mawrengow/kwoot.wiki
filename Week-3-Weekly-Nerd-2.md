@@ -35,7 +35,7 @@
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>In de editie van deze week van de Weekly Nerd zal Deanna Bosschert, een software engineer en voormalig CMD- student, haar ervaringen delen over het werken in de industrie na het afstuderen.</p>
 
 <br>
 
