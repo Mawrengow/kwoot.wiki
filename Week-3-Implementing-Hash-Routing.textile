@@ -45,10 +45,31 @@ Door zijn uitleg te volgen, kun je eenvoudig een hashed router implementeren voo
 <br>
 
 ```
-
-Code Snippet
-
-
+function onRouteChanged() {
+   const hash = window.location.hash;
+   const routerView = document.getElementById("router-view");
+ 
+   if (!(routerView instanceof HTMLElement)) {
+     throw new ReferenceError("No router view element available for rendering");
+   }
+ 
+   switch (hash) {
+     case "#home":
+      routerView.innerHTML = "<h1>Home<h1>";
+       break;
+ 
+     case "#about":
+      routerView.innerHTML = "<h1>About me</h1>";
+       break;
+ 
+     default:
+      routerView.innerHTML = "<h1>404 Error</h1>";
+       break;
+   }
+}
+ 
+ 
+ window.addEventListener("hashchange", onRouteChanged);
 ```
 
 <br>
@@ -65,10 +86,36 @@ Code Snippet
 <br>
 
 ```
-
-Code Snippet
-
-
+function loadPage(page) {  
+   fetch(`pages/${page}.html`)
+     .then(response => response.text())
+     .then(html => routerView.innerHTML = html);
+ }
+ 
+function onRouteChanged() {
+   const hash = window.location.hash;
+ 
+   if (!(routerView instanceof HTMLElement)) {
+     throw new ReferenceError("No router view element available for rendering");
+   }
+   
+      switch (hash) {
+         case "#home":
+           loadPage("home");
+           break;
+       
+         case "#about":
+           loadPage("about");
+           break;
+       
+         default:
+           loadPage("404");
+           break;
+   }
+}
+ 
+ 
+ window.addEventListener("hashchange", onRouteChanged);
 ```
 
 <br>
@@ -85,10 +132,37 @@ Code Snippet
 <br>
 
 ```
-
-Code Snippet
-
-
+function onRouteChanged() {
+   const hash = window.location.hash;
+   const routerView = document.getElementById("router-view");
+ 
+   if (!(routerView instanceof HTMLElement)) {
+     throw new ReferenceError("No router view element available for rendering");
+   }
+ 
+   switch (hash) {
+     case "#home":
+      fetch("pages/home.html")
+      .then(response => response.text())
+      .then(html => routerView.innerHTML = html);
+       break;
+ 
+     case "#about":
+      fetch("pages/about.html")
+      .then(response => response.text())
+      .then(html => routerView.innerHTML = html);
+       break;
+ 
+     default:
+      fetch("pages/404.html")
+      .then(response => response.text())
+      .then(html => routerView.innerHTML = html);
+       break;
+   }
+}
+ 
+ 
+ window.addEventListener("hashchange", onRouteChanged);
 ```
 
 <br>
