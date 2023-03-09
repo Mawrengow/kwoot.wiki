@@ -94,6 +94,9 @@ Code Snippet
 
 ```
 
+<br>
+<br>
+
 <h6>EN</h6>
 <p>With the modified code above, we have now implemented hash routing more efficiently in our web application. The essence remains the same, but we have made it easier to maintain.</p>
 
