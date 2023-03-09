@@ -8,7 +8,7 @@
 3 &nbsp;&nbsp;[User Interface Design](https://github.com/Marengd/kwoot/wiki/Week-2-User-Interface-Design) <br>
 4 &nbsp;&nbsp;[Wire Flow](https://github.com/Marengd/kwoot/wiki/Week-2-Wireflow) <br>
 5 &nbsp;&nbsp;[Weekly Nerd 1](https://github.com/Marengd/kwoot/wiki/Week-2-Weekly-Nerd-1) <br>
-6 &nbsp;&nbsp;[Progress Discussion 1](https://github.com/Marengd/kwoot/wiki/Week-2-Progress-Discussion) <br>
+6 &nbsp;&nbsp;[Progress Discussion 1](https://github.com/Marengd/kwoot/wiki/Week-2-Progress-Discussion-1) <br>
 
 ## Week 3
 1&nbsp;&nbsp;[Implementing Hash Routing]() <br>
