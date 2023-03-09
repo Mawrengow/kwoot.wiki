@@ -1,10 +1,10 @@
-!<h6>EN</h6>
-<p>In this chapter, I will</p>
+<h6>EN</h6>
+<p>In this chapter, I'm sharing the notes I took during the 'Weekly Nerds.'</p>
 
 <br>
 
 <h6>NL</h6>
-<p>In dit hoofdstuk zal ik</p>
+<p>In dit hoofdstuk deel ik de aantekeningen die ik gemaakt heb tijdens de 'Weekly Nerds'.</p>
 
 
 <br>
