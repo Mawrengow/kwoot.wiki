@@ -1,0 +1,57 @@
+<h6>EN</h6>
+<p>In the chapter "Control Flow", I explain what a Control Flow is and why it is important in the web application design process. I then showcase my Control flow.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>In het hoofdstuk "Control Flow". Leg ik uit wat een Control Flow is en waarom het belangrijk is in het ontwerpproces van een webapplicatie. Vervolgens toon ik mijn Control Flow</p>
+
+
+<br>
+<br>
+<br>
+
+
+<h2> Control Flow </h2>
+
+<h6>EN</h6>
+<p>For Front End Developers, control flow symbolizes the logic applied to determine how the user interface is displayed and how it responds to user interaction. This may include, for example, displaying certain elements only if a certain condition is met, such as selecting an option.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Voor Front End Developers staat de control flow symbool voor de logica die wordt toegepast om te bepalen hoe de gebruikersinterface wordt weergegeven en hoe deze reageert op de interactie van de gebruiker. 
+
+Dit kan bijvoorbeeld inhouden dat bepaalde elementen allen worden weergegeven als er aan een bepaalde voorwaarde wordt voldaan, zoals het selecteren van een optie. </p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<br>
+<br>
+<br>
+
+
+<h2> Control Flow, for my project </h2>
+
+<h6>EN</h6>
+<p>For my project, the Kanye West Word of Wisdom Generator, I have also developed a control flow to determine how the user interface should respond to user interaction. This ensures that certain elements are only displayed when certain conditions are met, such as when a user selects a specific option.
+
+The control flow helps streamline the user process.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Voor mijn project, de Kanye West, Word of Wisdom Generator, heb ik ook een control flow uitgewerkt om te bepalen hoe de gebruikersinterface moet reageren op de interactie van de gebruiker. Dit zorgt ervoor dat bepaalde elementen alleen worden weergegeven wanneer aan bepaalde voorwaarden wordt voldaan, bijvoorbeeld wanneer een gebruiker een bepaalde optie selecteert. 
+
+De control flow helpt bij het stroomlijnen van het gebruikersproces.</p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<br>
+<br>
+<br>
+
