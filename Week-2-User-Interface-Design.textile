@@ -57,7 +57,7 @@
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>Tijdens het High Fidelity ontwerpen van de schermen, gebruik ik de Low Fidelity schermen enkel als geraamte. Ik heb bijvoorbeeld in gedachte dat ik de "quote generator" op een apart scherm wil hebben om informatie en interactie van elkaar te scheiden, dat ik voor het genereren van de quotes een prominent aanwezige knop wil hebben die ik rechtsonderin het beeld positioneer. En dan tijdens het genereren van de quotes, deze uitgetypt moeten worden in de vorm van een animatie.</p>
 
 <br>
 
