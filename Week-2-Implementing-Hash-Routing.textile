@@ -10,20 +10,17 @@
 <br>
 <br>
 <br>
-<br>
 
 
-<h2> title </h2>
-
-<br>
+<h2> Hash Routing </h2>
 
 <h6>EN</h6>
-<p>Lorem Ipsum sit dolor amet.</p>
+<p>Hash routing is a technique used to create single-page web applications that do not require the page to be reloaded with each navigation. Instead, the route that the user follows is tracked in the URL after a "#" sign. This allows the web application to manage the browser history without needing to reload the page.</p>
 
 <br>
 
 <h6>NL</h6>
-<p>Lorem ipsum sit dolor amet.</p>
+<p>Hash routing is een techniek die wordt gebruikt om single-page webapplicaties te maken zonder dat de pagina opnieuw moet worden geladen bij elke navigatie. In plaats daarvan wordt de route die de gebruiker volgt bijgehouden in de URL na een "#" teken. Dit stelt de webapplicatie in staat om de browsergeschiedenis te beheren zonder dat de pagina opnieuw hoeft te worden geladen.</p>
 
 <br>
 
@@ -31,12 +28,34 @@
 
 <br>
 <br>
+<br>
 
+
+<h2> Implementing, Hash Routing </h2>
+
+<h6>EN</h6>
+<p>To implement 'Hash routing' in my application, I followed <a href='https://dev.to/aminnairi">Amin's</a> explanation to create <a href="https://dev.to/aminnairi/a-router-without-a-web-server-in-vanilla-javascript-3bmg">'A Router Without a Web Server in Vanilla JavaScript'</a>. In this, Amin explains what a hashed router is and how we can set it up step-by-step.
+
+By following his explanation, you can easily implement a hashed router for your project, and the code required for this looks like this.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Om 'Hash routing' te implementeren in mijn applicatie heb ik de uitleg van <a href='https://dev.to/aminnairi">Amin</a> gevolgd om <a href="https://dev.to/aminnairi/a-router-without-a-web-server-in-vanilla-javascript-3bmg">'A Router Without a Web Server in Vanilla JavaScript'</a> te creëren. Hierin legt Amin uit wat een hashed router is en hoe we deze stapsgewijs kunnen opzetten.
+
+Door zijn uitleg te volgen, kun je eenvoudig een hashed router implementeren voor jouw project en ziet de code die hiervoor nodig is er als volgt uit.</p>
+
+<br>
+
+```
 
 Code Snippet
+
+
 ```
-$ <> Code
-```
+
+<br>
+<br>
 
 
 
