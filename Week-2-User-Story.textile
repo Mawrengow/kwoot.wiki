@@ -1,10 +1,10 @@
 <h6>EN</h6>
-<p>In this chapter, I will discuss the User Story that I have chosen for my project and how I addressed it to improve the functionality of my web application.</p>
+<p>In this chapter, I will discuss the User Story that I have chosen for my project.</p>
 
 <br>
 
 <h6>NL</h6>
-<p>In dit hoofdstuk zal ik de User Story bespreken die ik heb gekozen voor mijn Project en hoe ik deze heb aangepakt om de functionaliteit van mijn webapplicatie te verbeteren.</p>
+<p>In dit hoofdstuk zal ik de User Story bespreken die ik heb gekozen voor mijn Project.</p>
 
 
 <br>
