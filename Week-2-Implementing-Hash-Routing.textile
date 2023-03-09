@@ -1,7 +1,9 @@
-<h5>English</h5>
+<h6>EN</h6>
 <p>In this chapter, I will explain how I implemented hash routing in my web application. I will discuss the technology behind hash routing and demonstrate how I implemented it in my web application.</p>
 
-<h5>Dutch</h5>
+<br>
+
+<h6>NL</h6>
 <p>In dit hoofdstuk zal ik uitleggen hoe ik hash routing heb geïmplementeerd in mijn webapplicatie. Ik zal de technologie achter hash routing bespreken en laten zien hoe ik deze heb geïmplementeerd in mijn webapplicatie.</p>
 
 
@@ -15,11 +17,13 @@
 
 <br>
 
-<h4>English</h4>
-<p> Lorem Ipsum sit dolor amet. </p>
+<h6>EN</h6>
+<p>Lorem Ipsum sit dolor amet.</p>
 
-<h4>Dutch</h4>
-<p> Lorem Ipsum sit dolor amet. </p>
+<br>
+
+<h6>NL</h6>
+<p>Lorem ipsum sit dolor amet.</p>
 
 <br>
 
