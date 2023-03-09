@@ -15,12 +15,12 @@
 <h2> ES Modules </h2>
 
 <h6>EN</h6>
-<p></p>
+<p>ES modules are a way to structure and organize JavaScript code in different files. It offers benefits such as reusability, better security, and easier maintenance of the codebase. In this chapter, I will explain how I have implemented ES modules in my web application and which steps I have taken to make this possible.</p>
 
 <br>
 
 <h6>NL</h6>
-<p></p>
+<p>ES modules zijn een manier om JavaScript-code te structureren en te organiseren in verschillende bestanden. Het biedt voordelen zoals herbruikbaarheid, betere beveiliging en eenvoudiger onderhoud van de codebase. In dit hoofdstuk zal ik uitleggen hoe ik ES modules heb geïmplementeerd in mijn webapplicatie en welke stappen ik heb genomen om dit mogelijk te maken.</p>
 
 <br>
 
