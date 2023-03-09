@@ -30,12 +30,16 @@
 <h2>Progress conversation 2, with teacher</h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>After working for two weeks on my web application, the second progress meeting took place with one of the teachers who teaches this subject, Joost. It was a very pleasant conversation and I was again the only one present from my group. This allowed me to review my current position in the process together with Joost and dive deeper into my code. It was very nice to speak with him, as he, as the teacher of the project, has a more critical eye than a student assistant. 
+
+Several important outcomes emerged from the meeting.</p>
 
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>Na twee weken gewerkt te hebben aan mijn webapplicatie vond het tweede voortgangsgesprek plaats met een van de docenten die dit vak geeft, Joost. Het was een erg prettig gesprek en ik was opnieuw als enige van mijn groep aanwezig. Hierdoor kon ik samen met Joost kijken naar waar ik nu sta in het proces en dieper ingaan op mijn code. Het was erg fijn om met hem te spreken, omdat hij als docent van het project een kritischer oog heeft dan een student-assistent. 
+
+Uit het gesprek kwamen enkele belangrijke uitkomsten naar voren.</p>
 
 <br>
 
