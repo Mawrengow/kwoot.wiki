@@ -38,12 +38,12 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 <h2> Low Fidelity </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>Based on the outlined wireframes, I have elaborated a Lo Fidelity Wireflow. This is a schematic representation of the user flow, in which I used simple symbols and arrows to illustrate the different steps of the interaction between the user and the application.</p>
 
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>Op basis van de geschetste wireframes heb ik een Lo Fidelity Wireflow uitgewerkt. Dit is een schematische weergave van de gebruikersflow waarbij ik gebruik heb gemaakt van simpele symbolen en pijlen om de verschillende stappen van de interactie tussen de gebruiker en de applicatie weer te geven.</p>
 
 <br>
 
@@ -56,12 +56,12 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 <h2> High Fidelity </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>Based on the outlined wireframes, I have elaborated a Hi Fidelity Wireflow. This is a detailed representation of the user flow, in which I used more complex visual elements and interactions to illustrate the various steps and functionalities of the application. The Hi Fidelity Wireflow provides a high level of detail and accuracy, allowing for a more realistic representation of the user experience.</p>
 
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>Op basis van de geschetste wireframes heb ik een Hi Fidelity Wireflow uitgewerkt. Dit is een gedetailleerde representatie van de gebruikersflow, waarbij ik meer complexe visuele elementen en interacties heb gebruikt om de verschillende stappen en functionaliteiten van de applicatie te illustreren. De Hi Fidelity Wireflow biedt een hoog niveau van detail en nauwkeurigheid, waardoor een meer realistische weergave van de gebruikerservaring mogelijk is.</p>
 
 <br>
 
