@@ -44,11 +44,7 @@
 <br>
 
 ```
-
-
 <script type="module" src="./js/app.js"></script>
-
-
 ```
 
 <br>
@@ -65,11 +61,7 @@
 <br>
 
 ```
-
-
 import '../js/router.js';
-
-
 ```
 
 <br>
@@ -86,13 +78,9 @@ import '../js/router.js';
 <br>
 
 ```
-
-
 export function example () {
   console.log("I am the example.");
 }
-
-
 ```
 
 <br>
@@ -109,12 +97,9 @@ export function example () {
 <br>
 
 ```
-
 import { example } from "./example_functions.js";
 
 example();
-
-
 ```
 
 <br>
