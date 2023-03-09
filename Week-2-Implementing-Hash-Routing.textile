@@ -83,7 +83,7 @@ Code Snippet
 <br>
 
 <h6>NL</h6>
-<p>Door middel van de bovenstaande code kunnen we de HTML en JavaScript nu scheiden. Het enige nadeel van de huidige 'hash routing' methode is dat het nadelig is voor onze bestandsstructuur. Momenteel is het alleen mogelijk om de HTML-pagina's die zich op hetzelfde niveau als de index.HTML bevinden op te halen. Dit is echter niet ideaal, omdat we deze pagina's bijvoorbeeld in een map genaamd 'pages' willen plaatsen./p>
+<p>Door middel van de bovenstaande code kunnen we de HTML en JavaScript nu scheiden. Het enige nadeel van de huidige 'hash routing' methode is dat het nadelig is voor onze bestandsstructuur. Momenteel is het alleen mogelijk om de HTML-pagina's die zich op hetzelfde niveau als de index.HTML bevinden op te halen. Dit is echter niet ideaal, omdat we deze pagina's bijvoorbeeld in een map genaamd 'pages' willen plaatsen.</p>
 
 <br>
 
@@ -100,7 +100,7 @@ Code Snippet
 <br>
 
 <h6>NL</h6>
-<p>Met de aangepaste code hierboven hebben we 'Hash routing' nu efficiënter geïmplementeerd in onze webapplicatie. De essentie blijft hetzelfde, maar we hebben het nu makkelijker gemaakt om te onderhouden./p>
+<p>Met de aangepaste code hierboven hebben we 'Hash routing' nu efficiënter geïmplementeerd in onze webapplicatie. De essentie blijft hetzelfde, maar we hebben het nu makkelijker gemaakt om te onderhouden.</p>
 
 
 
