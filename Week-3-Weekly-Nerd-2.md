@@ -27,7 +27,7 @@
 <br>
 
 
-<h2> Weekly Nerd 1, By Deanna Bosschert </h2>
+<h2> Weekly Nerd 2, By Deanna Bosschert </h2>
 
 <h6>EN</h6>
 <p> </p>
@@ -36,6 +36,16 @@
 
 <h6>NL</h6>
 <p> </p>
+
+<h2> Weekly Nerd 2, Notes </h2>
+
+<h6>EN</h6>
+<p> </p>
+
+<br>
+
+<h6>NL</h6>
+<p>Belangrijkste punten uit de aantekeningen uit de Weekly Nerd 2, gegeven door Deanna Bosschert.</p>
 
 <br>
 
@@ -66,6 +76,22 @@
 </ul>
 
 <br>
+
+<h2> Weekly Nerd 2, Quote </h2>
+
+<h6>EN</h6>
+<p>The quote that stood out for me during the Weekly Nerd.</p>
+
+<blockquote>
+" One of the things that makes us so valuable after we have graduated is that CMD keeps us up to date with the latest developments in our profession. "
+</blockquote>
+
 <br>
-<br>
+
+<h6>NL</h6>
+<p>De quote die er voor mij tussenuit sprong tijdens de Weekly Nerd.</p>
+
+<blockquote>
+" Wat ons onder andere zo waardevol maakt nadat we zijn afgestudeerd, is dat we vanuit CMD op de hoogte zijn van de laatste ontwikkelingen binnen ons vak. "
+</blockquote>
 
