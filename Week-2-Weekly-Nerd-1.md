@@ -50,7 +50,6 @@
     <li>Naming things is extremely difficult.</li>
     <li>Name all the comments in English.</li>
 <br>
-    <li></li>
     <li>Dev Tool, Elastic Search for advanced search functionality in systems.</li>
     <li>Dev Tool, Symfony Framework, a robust and mature framework.</li>
 <br>
@@ -68,7 +67,6 @@
     <li>Het benoemen van dingen is extreem moeilijk.</li>
     <li>Noem alle opmerkingen in het Engels.</li>
 <br>
-    <li></li>
     <li>Dev Tool, Elastic Search voor geavanceerde zoekfunctionaliteit in systemen.</li>
     <li>Dev Tool, Symfony Framework, een robuust en volwassen framework.</li>
 <br>
