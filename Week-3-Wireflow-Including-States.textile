@@ -1,0 +1,51 @@
+<h6>EN</h6>
+<p>In the chapter "Wireflow including states", I explain what a wireflow is and why it is important in the web application design process. I then showcase my wireflow, including the various states.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>In het hoofdstuk "Wireflow including states". Leg ik uit wat een wireflow is en waarom het belangrijk is in het ontwerpproces van een webapplicatie. Vervolgens toon ik mijn wireflow, inclusief de verschillende states.</p>
+
+
+<br>
+<br>
+<br>
+
+
+<h2> Wireflow, including the states </h2>
+
+<h6>EN</h6>
+<p>A wireflow is a schematic representation of the structure and functionality of a web application that supports the design process and improves the user experience. By implementing different states, such as loading, empty, error and zero, the wireflow becomes more complete and accurate. 
+
+This makes it easier for designers and developers to optimize the interaction between the user and the application and improve the functionality of the web application. A wireflow has the advantage of visualizing the entire user experience and provides the ability to make quick and easy iterations in the design.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Een wireflow is een schematische weergave van de structuur en functionaliteit van een webapplicatie die het ontwerpproces ondersteunt en de gebruikerservaring verbetert. Door verschillende states te implementeren, zoals zero state, error en loading, wordt de wireflow completer en nauwkeuriger. Dit maakt het voor ontwerpers en ontwikkelaars gemakkelijker om de interactie tussen de gebruiker en de applicatie te optimaliseren en de functionaliteit van de webapplicatie te verbeteren. 
+
+Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseert en biedt de mogelijkheid om snel en eenvoudig iteraties door te voeren in het ontwerp.</p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<br>
+<br>
+<br>
+
+
+<h2> Implementing, Hash Routing </h2>
+
+<h6>EN</h6>
+<p></p>
+
+<br>
+
+<h6>NL</h6>
+<p></p>
+
+<br>
+
+
+
