@@ -26,9 +26,6 @@
 
 <br>
 <br>
-<br>
-<br>
-<br>
 
 
 <h2> Implementing, Hash Routing </h2>
