@@ -12,22 +12,22 @@
 <br>
 
 
-<h2> Weekly Nerd </h2>
+<h2>Progress Discussion</h2>
 
 <h6>EN</h6>
-<p>This is a weekly recurring event in which a series of presentations and guest lectures are given by experts from the field. The goal of the Weekly Nerd is to inspire and inform people about the latest developments in technology, design, and other relevant topics.</p>
+<p>During these conversations, my written HTML, CSS, and JavaScript are reviewed together with me to identify potential areas for improvement. This way, I can receive specific feedback on my work and focus on improving my code.</p>
 
 <br>
 
 <h6>NL</h6>
-<p> Dit is een wekelijks terugkerend event waarbij een serie presentaties en gastcolleges gegeven worden door experts uit het werkveld. Het doel van de Weekly Nerd is om mensen te inspireren en te informeren over de nieuwste ontwikkelingen op het gebied van technologie, design en andere relevante onderwerpen.</p>
+<p> Tijdens deze gesprekken wordt er samen met mij gekeken naar mijn geschreven HTML, CSS en JavaScript om eventuele verbeterpunten te identificeren. Op deze manier kan ik concrete feedback krijgen over mijn werk en kan ik gericht werken aan het verbeteren van mijn code.</p>
 
 <br>
 <br>
 <br>
 
 
-<h2> Weekly Nerd 1, By Susan Lau </h2>
+<h2>Progress conversation 1, with student a assistant</h2>
 
 <h6>EN</h6>
 <p>In the upcoming edition of Weekly Nerd, I have the pleasure of being able to listen to the story of Susan Lau, an experienced back-end developer at Campspace.</p>
