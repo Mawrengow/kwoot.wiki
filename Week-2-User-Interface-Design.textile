@@ -4,7 +4,7 @@
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>In dit hoofdstuk over User Interface Design zal mijn het proces van Low fidelity naar Hi fidelity behandelen.</p>
 
 
 <br>
@@ -34,12 +34,12 @@
 <h2> Low Fidelity </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>When sketching low fidelity screens, I only think about the necessary elements that should be included on that screen and try to place them accordingly. I work as abstractly as possible so as not to get stuck, and I have room to adjust style elements like color, typography, and shape later in the process.</p>
 
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p>Voor het schetsen van low fidelity schermen denk ik enkel na over de noodzakelijke elementen die op dat scherm moeten komen en probeer ik deze een plek te geven. Ik werk hierbij zo abstract mogelijk, zodat ik mijzelf niet vastpin en later in het proces nog ruimte heb om stijlelementen zoals kleur, typografie en vorm aan te passen.</p>
 
 <br>
 
