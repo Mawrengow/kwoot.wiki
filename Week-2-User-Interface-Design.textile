@@ -15,7 +15,9 @@
 <h2> User Interface Design </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>User Interface Design is an essential part of the process of moving from a design to an actual product. It is the visual representation of the interaction between a user and the product. Determining a design is not only important for making a product more attractive, but also provides guidance for developers. A clear design visually demonstrates how everything should look, which contributes to a streamlined development of the product.
+
+Through User Interface Design, we can optimize the user experience and create a product that is both functional and aesthetically appealing.</p>
 
 <br>
 
