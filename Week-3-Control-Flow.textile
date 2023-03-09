@@ -26,9 +26,6 @@ Dit kan bijvoorbeeld inhouden dat bepaalde elementen allen worden weergegeven al
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
 <br>
 <br>
 
