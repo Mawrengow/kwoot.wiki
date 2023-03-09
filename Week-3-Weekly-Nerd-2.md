@@ -45,18 +45,18 @@
 <br>
 
 <ul>
-    <li>Communicatie is de sleutel.</li>
-    <li>Communicatie tussen Designer en Developer, kan lastig zijn.</li>
+    <li>Communication is the key.</li>
+    <li>Communication between Designer and Developer can be difficult.</li>
 <br>
-    <li>Lever als Designer, responsive werk op met bijvoorbeeld breakpoints.</li>
-    <li>Lever als Designer, op hoe componenten zich gedragen.</li>
-    <li>Lever als Designer, verschillende bestandsvormen op van afbeeldingen.</li>
-    <li>Lever als Designer, de bijgesneden afbeeldingen op</li>
-    <li>Tool Zeplin, overwegen voor Hand- off in de toekomst.</li>
-    <li>tool Invision, in combinatie met Tool Zeplin overwegen voor Hand- off in de toekomst.</li>
+    <li>Live as a Designer, responsive work on, for example, breakpoints.</li>
+    <li>Provide as a Designer, on how components behave.</li>
+    <li>Provide as a Designer, different file formats of images.</li>
+    <li>Provide as a Designer, the cut images on.</li>
+    <li>Tool Zeplin, consider for Hand-off in the future.</li>
+    <li>Tool Invision, combined with Tool Zeplin consider for Hand-off in the future.</li>
 <br>
-    <li>Wees als Designer consistent in afstanden.</li>
-    <li>Wees als Designer consistent in formaten.</li>
+    <li>Be as a Designer consistent in spacings.</li>
+    <li>Be as a Designer consistent in formats.</li>
 </ul>
 
 <br>
