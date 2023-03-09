@@ -39,13 +39,76 @@
 <br>
 
 <h6>NL</h6>
+<p>Voor het implementeren van modules in mijn eigen project ben ik aan de slag gegaan met de uitleg op MDN <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules">JavaScript Modules</a>. Daar wordt uitgelegd wat JavaScript- Modules zijn en hoe je deze aan de hand van voorbeelden kunt implementeren in je eigen project. Om te beginnen, voeg je de onderstaande scripttag toe aan je HTML bestand.</p>
+
+<br>
+
+```
+
+<script type="module" src="./js/app.js"></script>
+
+
+```
+
+<br>
+<br>
+
+<h6>EN</h6>
+<p></p>
+
+<br>
+
+<h6>NL</h6>
 <p></p>
 
 <br>
 
 ```
 
-Code Snippet
+
+import '../js/router.js';
+
+
+```
+
+<br>
+<br>
+
+<h6>EN</h6>
+<p></p>
+
+<br>
+
+<h6>NL</h6>
+<p></p>
+
+<br>
+
+```
+
+export function example () {
+  console.log("I am the example.");
+}
+
+
+```
+
+<br>
+<br>
+
+<h6>EN</h6>
+<p></p>
+
+<br>
+
+<h6>NL</h6>
+<p></p>
+
+<br>
+
+```
+
+import { example } from "./example_functions.js";
 
 
 ```
