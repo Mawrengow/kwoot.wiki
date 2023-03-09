@@ -45,6 +45,7 @@
 
 ```
 
+
 <script type="module" src="./js/app.js"></script>
 
 
@@ -75,16 +76,17 @@ import '../js/router.js';
 <br>
 
 <h6>EN</h6>
-<p></p>
+<p>In addition to importing entire JavaScript files, as I have shown in the example above, it is also possible with JavaScript modules to make only certain functions available to other JavaScript files. By placing the word "export" before the function, I make this function available for other JavaScript files. As I continue working on my web application, I plan to make use of this feature.</p>
 
 <br>
 
 <h6>NL</h6>
-<p></p>
+<p>Naast het importeren van hele JavaScript bestanden, zoals ik heb laten zien in het bovenstaande voorbeeld, is het met JavaScript Modules ook mogelijk om bijvoorbeeld alleen bepaalde functies beschikbaar te maken voor andere JavaScript bestanden. Door het woord "export" vóór de functie te plaatsen, maak ik deze functie dus beschikbaar voor andere JavaScript bestanden. Zodra ik verder ben met mijn webapplicatie, ben ik van plan hiervan gebruik te maken.</p>
 
 <br>
 
 ```
+
 
 export function example () {
   console.log("I am the example.");
