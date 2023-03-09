@@ -28,7 +28,7 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week_3/week_3_wireflow_including_states.jpg!
 
 <br>
 <br>
@@ -49,7 +49,7 @@ Revised: I have designed a wireflow based on my wireframes and a previous wirefl
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week_3/week_3_wireflow_including_states.jpg!
 
 <br>
 <br>
@@ -72,7 +72,7 @@ Tijdens het ophalen van deze citaten, navigeert de gebruiker door de onderstaand
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week_3/week_3_loading_state_2.jpg!
 
 <br>
 <br>
@@ -95,7 +95,7 @@ In het geval dat dit gebeurt, informeer ik de gebruiker hierover en leid ik de g
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week_3/week_3_loading_state_error.jpg!
 
 <br>
 <br>
@@ -114,7 +114,7 @@ In het geval dat dit gebeurt, informeer ik de gebruiker hierover en leid ik de g
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week_3/week_3_empty_state.jpg!
 
 <br>
 <br>
@@ -135,7 +135,7 @@ In onderstaande afbeelding is de 'flow' te zien die de gebruiker aflegt.</p>
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week_3/week_3_loading_state_2.jpg!
 
 
 
