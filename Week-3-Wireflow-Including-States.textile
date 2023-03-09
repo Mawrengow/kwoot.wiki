@@ -103,12 +103,12 @@ In het geval dat dit gebeurt, informeer ik de gebruiker hierover en leid ik de g
 <h2> Emtpy State </h2>
 
 <h6>EN</h6>
-<p></p>
+<p>When opening the 'Quote Generator', no quote is intentionally displayed to enhance the experience. However, it can be confusing to understand the interaction when presented with a page that has relatively little content. Therefore, I have included a subtle visual hint in the design as an 'empty state'. With the minimalist design, I am confident that nothing more than this visual hint is necessary and that the user will navigate through the following 'Flow' intuitively.</p>
 
 <br>
 
 <h6>NL</h6>
-<p></p>
+<p>Bij het openen van de 'Quote Generator' is er bewust nog geen quote getoond om de ervaring compleet te maken. Het kan echter verwarrend zijn wat de interactie precies is bij het zien van een pagina met relatief weinig inhoud. Daarom heb ik als 'empty state' een subtiele visuele hint opgenomen in het ontwerp. Door het minimalistische ontwerp ben ik ervan overtuigd dat er niet meer nodig is dan deze visuele hint en dat de gebruiker intuïtief door de onderstaande 'Flow' zal navigeren.</p>
 
 <br>
 
