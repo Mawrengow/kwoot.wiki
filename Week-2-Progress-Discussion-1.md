@@ -35,7 +35,7 @@
 <br>
 
 <h6>NL</h6>
-<p>Na een week werken vond het eerste voortgangsgesprek plaats met de student-assistent Tom. Ik was als enige van mijn groep aanwezig, dus had ik de volle 30 minuten de tijd om antwoord te krijgen op vragen of onduidelijkheden. Dit zijn de belangrijkste uitkomsten van het voortgangsgesprek.</p>
+<p>Na een week werken vond het eerste voortgangsgesprek plaats met de student- assistent Tom. Ik was als enige van mijn groep aanwezig, dus had ik de volle 30 minuten de tijd om antwoord te krijgen op vragen of onduidelijkheden. Omdat dit de eerste week was, kon ik hem helaas niet overspoelen met vragen. Dus had ik 30 minuten de tijd om te luisteren naar hoe hij deze Minor heeft ervaren. Dit zijn de belangrijkste uitkomsten van het voortgangsgesprek.</p>
 
 <br>
 
@@ -47,27 +47,32 @@
 <br>
 
 <ul>
-    <li>Naming things is extremely difficult.</li>
-    <li>Name all the comments in English.</li>
-<br>
-    <li>Dev Tool, Elastic Search for advanced search functionality in systems.</li>
-    <li>Dev Tool, Symfony Framework, a robust and mature framework.</li>
-<br>
-    <li>Dev Tip, Let the data do the work. Structure the HTML once.</li>
+    <li>Delivered good work after one week.</li>
+    <br>
+    <li>HTML, CSS, and JavaScript look neat.</li>
+    <li>Consistent in writing HTML, CSS, and JavaScript.</li>
+    <li>Add comments in code for clarification.</li>
+    <li>File structure is organized and neat.</li>
+    <br>
+    <li>A tip, to write all variables in English.</li>
 </ul>
 
 <br>
 
 <h6>NL</h6>
-<p>Belangrijkste punten uit de het voortgangsgesprekt.</p>
+<p>Belangrijkste punten uit het voortgangsgesprek.</p>
 
 <br>
 
 <ul>
-
-
-
-
+    <li>Na één week goed werk weten te leveren.</li>
+<br>
+    <li>HTML, CSS en JavaScript zien er verzorgd uit.</li>
+    <li>Consistent in het schrijven van HTML, CSS en JavaScript</li>
+    <li>Plaats opmerkingen in code ter verduidelijking.</li>
+    <li>Bestandstructuur is overzichtelijk en verzorgd.</li>
+<br>
+    <li>Een tip, om alle variabelen in het Engels te schrijven.</li>
 </ul>
 
 <br>
