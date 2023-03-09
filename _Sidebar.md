@@ -24,7 +24,4 @@
 
 ## Week 5
 1 &nbsp;&nbsp;[Design Review]() <br>
-2 &nbsp;&nbsp;[✵]() <br>
-3 &nbsp;&nbsp;[✵]() <br>
-4 &nbsp;&nbsp;[✵]() <br>
-5 &nbsp;&nbsp;[✵]() <br>
+2 &nbsp;&nbsp;[Code Deconstruction]() <br>
