@@ -37,6 +37,8 @@
 <h6>NL</h6>
 <p> </p>
 
+<br>
+
 <h2> Weekly Nerd 2, Notes </h2>
 
 <h6>EN</h6>
