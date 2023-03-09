@@ -43,7 +43,7 @@ Dit kan helpen bij het plannen en ontwerpen van de gebruikerservaring en de func
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week_3/week_3_activity_diagram.jpg!
 
 <br>
 <br>
