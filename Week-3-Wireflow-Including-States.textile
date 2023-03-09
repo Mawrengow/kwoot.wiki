@@ -114,6 +114,11 @@ In het geval dat dit gebeurt, informeer ik de gebruiker hierover en leid ik de g
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 
+<br>
+<br>
+<br>
+<br>
+
 <h2> Loading State </h2>
 
 <h6>EN</h6>
