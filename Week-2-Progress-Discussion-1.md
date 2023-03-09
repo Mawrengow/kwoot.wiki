@@ -30,12 +30,12 @@
 <h2>Progress conversation 1, with student a assistant</h2>
 
 <h6>EN</h6>
-<p>In the upcoming edition of Weekly Nerd, I have the pleasure of being able to listen to the story of Susan Lau, an experienced back-end developer at Campspace.</p>
+<p>After working for a week, the first progress meeting took place with the student assistant Tom. I was the only one present from my group, so I had the full 30 minutes to get answers to questions or uncertainties. These are the main outcomes of the progress meeting..</p>
 
 <br>
 
 <h6>NL</h6>
-<p>In deze editie van de Weekly Nerd heb ik het genoegen om te kunnen luisteren naar het verhaal van Susan Lau, een ervaren back- end developer bij Campspace.</p>
+<p>Na een week werken vond het eerste voortgangsgesprek plaats met de student-assistent Tom. Ik was als enige van mijn groep aanwezig, dus had ik de volle 30 minuten de tijd om antwoord te krijgen op vragen of onduidelijkheden. Dit zijn de belangrijkste uitkomsten van het voortgangsgesprek.</p>
 
 <br>
 
