@@ -76,12 +76,12 @@ import '../js/router.js';
 <br>
 
 <h6>EN</h6>
-<p>In addition to importing entire JavaScript files, as I have shown in the example above, it is also possible with JavaScript modules to make only certain functions available to other JavaScript files. By placing the word "export" before the function, I make this function available for other JavaScript files. As I continue working on my web application, I plan to make use of this feature.</p>
+<p>In addition to importing entire JavaScript files, as I have shown in the example above, it is also possible with JavaScript modules to make only certain functions available to other JavaScript files. By placing the word "export" before the function, I make this function available for other JavaScript files.</p>
 
 <br>
 
 <h6>NL</h6>
-<p>Naast het importeren van hele JavaScript bestanden, zoals ik heb laten zien in het bovenstaande voorbeeld, is het met JavaScript Modules ook mogelijk om bijvoorbeeld alleen bepaalde functies beschikbaar te maken voor andere JavaScript bestanden. Door het woord "export" vóór de functie te plaatsen, maak ik deze functie dus beschikbaar voor andere JavaScript bestanden. Zodra ik verder ben met mijn webapplicatie, ben ik van plan hiervan gebruik te maken.</p>
+<p>Naast het importeren van hele JavaScript bestanden, zoals ik heb laten zien in het bovenstaande voorbeeld, is het met JavaScript Modules ook mogelijk om bijvoorbeeld alleen bepaalde functies beschikbaar te maken voor andere JavaScript bestanden. Door het woord "export" vóór de functie te plaatsen, maak ik deze functie dus beschikbaar voor andere JavaScript bestanden.</p>
 
 <br>
 
@@ -99,18 +99,20 @@ export function example () {
 <br>
 
 <h6>EN</h6>
-<p></p>
+<p>After exporting the function, you need to import it in the file where you want to use it using the word "import" in combination with the following syntax. Below, I show how you can import the function and potentially call it in an example.</p>
 
 <br>
 
 <h6>NL</h6>
-<p></p>
+<p>Nadat je de functie hebt geëxporteerd, moet je deze importeren in het bestand waar je hem wilt gebruiken door het woord "import" te gebruiken in combinatie met de volgende syntaxis. Hieronder laat ik zien hoe je de functie kunt importeren en eventueel aanroepen in een voorbeeld.</p>
 
 <br>
 
 ```
 
 import { example } from "./example_functions.js";
+
+example();
 
 
 ```
