@@ -1,0 +1,51 @@
+<h6>EN</h6>
+<p>In this chapter, I will discuss the User Story that I have chosen for my project and how I addressed it to improve the functionality of my web application.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>In dit hoofdstuk zal ik de User Story bespreken die ik heb gekozen voor mijn Project en hoe ik deze heb aangepakt om de functionaliteit van mijn webapplicatie te verbeteren.</p>
+
+
+<br>
+<br>
+<br>
+
+
+<h2> User Story </h2>
+
+<h6>EN</h6>
+<p>A User Story is a short, simple description of a requirement or wish of the user of a product or system. A User Story can help to capture the user's desires in a structured and understandable way.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Een User Story is een korte, eenvoudige beschrijving van een vereiste of wens van de gebruiker van een product of systeem. Een User Story kan helpen om de wensen van de gebruiker op een gestructureerde en begrijpelijke manier vast te leggen.</p>
+
+<br>
+<br>
+<br>
+
+
+<h2> Writing, my own User Story </h2>
+
+<h6>EN</h6>
+<p>To implement modules in my own project, I started with the explanation on MDN <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules">JavaScript Modules</a>. There, it is explained what JavaScript modules are and how you can implement them in your own project using examples. To start with, you add the script tag below to your HTML file.</p>
+
+<br>
+
+<h6>NL</h6>
+<p>Voor het implementeren van modules in mijn eigen project ben ik aan de slag gegaan met de uitleg op MDN <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules">JavaScript Modules</a>. Daar wordt uitgelegd wat JavaScript Modules zijn en hoe je deze aan de hand van voorbeelden kunt implementeren in je eigen project. Om te beginnen, voeg je de onderstaande scripttag toe aan je HTML bestand.</p>
+
+<br>
+
+<blockquote>Lol</blockquote>
+
+<br>
+<br>
+<br>
+
+
+
+
+
