@@ -30,7 +30,7 @@
 <h2> Weekly Nerd 2, By Deanna Bosschert </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>In this week's edition of the Weekly Nerd, Deanna Bosschert, a software engineer and former CMD student. Deanna will be sharing her experiences of working in the industry after graduation.</p>
 
 <br>
 
