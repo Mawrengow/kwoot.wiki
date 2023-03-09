@@ -80,12 +80,12 @@ Tijdens het ophalen van deze citaten, navigeert de gebruiker door de onderstaand
 <h2> Error State </h2>
 
 <h6>EN</h6>
-<p></p>
+<p>The web application relies on the content of the Kanye.Rest API. If this content cannot be loaded, my web application is unusable. In case this happens, I inform the user about it and guide the user through the steps below.</p>
 
 <br>
 
 <h6>NL</h6>
-<p></p>
+<p>De webapplicatie is afhankelijk van de inhoud van de Kanye.Rest API. Als deze inhoud niet kan worden geladen, is mijn webapplicatie niet bruikbaar. In het geval dat dit gebeurt, informeer ik de gebruiker hierover en leid ik de gebruiker door de onderstaande stappen.</p>
 
 <br>
 
