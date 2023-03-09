@@ -15,12 +15,12 @@
 <h2> Weekly Nerd </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>This is a weekly recurring event in which a series of presentations and guest lectures are given by experts from the field. The goal of the Weekly Nerd is to inspire and inform people about the latest developments in technology, design, and other relevant topics.</p>
 
 <br>
 
 <h6>NL</h6>
-<p> </p>
+<p> Dit is een wekelijks terugkerend event waarbij een serie presentaties en gastcolleges gegeven worden door experts uit het werkveld. Het doel van de Weekly Nerd is om mensen te inspireren en te informeren over de nieuwste ontwikkelingen op het gebied van technologie, design en andere relevante onderwerpen.</p>
 
 <br>
 <br>
