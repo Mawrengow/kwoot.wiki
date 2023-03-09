@@ -57,12 +57,16 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 <h2> Loading State </h2>
 
 <h6>EN</h6>
-<p></p>
+<p>The Kanye.rest API returns only one quote after each request. Instead of having to send a request repeatedly, I would like to retrieve all the quotes during the startup of my web application and store them, for example, in the user's local storage. Then, I can display these quotes one by one when the user presses the button. 
+
+During the retrieval of these quotes, the user navigates through the 'Flow' below.</p>
 
 <br>
 
 <h6>NL</h6>
-<p></p>
+<p>De Kanye.rest API geeft na elk verzoek slechts één quote terug. In plaats van steeds opnieuw een verzoek te moeten sturen, zou ik alle citaten willen ophalen tijdens het opstarten van mijn webapplicatie en ze bijvoorbeeld opslaan in de lokale opslag van de gebruiker. Vervolgens kan ik deze citaten één voor één weergeven wanneer de gebruiker op de knop drukt. 
+
+Tijdens het ophalen van deze citaten, navigeert de gebruiker door de onderstaande 'Flow'.</p>
 
 <br>
 
@@ -114,7 +118,9 @@ Een wireflow heeft als voordeel dat het de gehele gebruikerservaring visualiseer
 <br>
 
 <h6>NL</h6>
-<p>Naast het ophalen van de gegevens is het uittypen van de opgehaalde quote ook een 'loading state'. Na het indrukken van de knop wordt de quote geladen, en moet de gebruiker wachten totdat deze quote is uitgetypt.</p>
+<p>Naast het ophalen van de gegevens is het uittypen van de opgehaalde quote ook een 'loading state'. Na het indrukken van de knop wordt de quote geladen, en moet de gebruiker wachten totdat deze quote is uitgetypt.
+
+In onderstaande afbeelding is de 'flow' te zien die de gebruiker aflegt.</p>
 
 <br>
 
