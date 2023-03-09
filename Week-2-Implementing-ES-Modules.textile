@@ -39,7 +39,7 @@
 <br>
 
 <h6>NL</h6>
-<p>Voor het implementeren van modules in mijn eigen project ben ik aan de slag gegaan met de uitleg op MDN <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules">JavaScript Modules</a>. Daar wordt uitgelegd wat JavaScript- Modules zijn en hoe je deze aan de hand van voorbeelden kunt implementeren in je eigen project. Om te beginnen, voeg je de onderstaande scripttag toe aan je HTML bestand.</p>
+<p>Voor het implementeren van modules in mijn eigen project ben ik aan de slag gegaan met de uitleg op MDN <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules">JavaScript Modules</a>. Daar wordt uitgelegd wat JavaScript Modules zijn en hoe je deze aan de hand van voorbeelden kunt implementeren in je eigen project. Om te beginnen, voeg je de onderstaande scripttag toe aan je HTML bestand.</p>
 
 <br>
 
@@ -54,12 +54,12 @@
 <br>
 
 <h6>EN</h6>
-<p></p>
+<p>Without having to add the JavaScript file router.js to my HTML file, I load it in the script of the JavaScript file app.js by adding the following line to it. The use of import is a characteristic of using JavaScript Modules, which allows you to write separate scripts and import them into other scripts where they are needed.</p>
 
 <br>
 
 <h6>NL</h6>
-<p></p>
+<p>Zonder dat ik het JavaScript bestand router.js hoef toe te voegen aan mijn HTML bestand, laadt ik deze in het script van het JavaScript bestand app.js door onderstaande regel hieraan toe te voegen. Het gebruik van import is een kenmerk van het gebruik van JavaScript Modules, waarmee je afzonderlijke scripts kunt schrijven en importeren in andere scripts waar ze nodig zijn.</p>
 
 <br>
 
