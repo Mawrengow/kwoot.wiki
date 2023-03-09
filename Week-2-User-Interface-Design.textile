@@ -52,7 +52,7 @@
 <h2> High Fidelity </h2>
 
 <h6>EN</h6>
-<p> </p>
+<p>When designing the high fidelity screens, I use the low fidelity screens as a skeleton. For example, I have in mind that I want the "quote generator" on a separate screen to separate information from interaction, that I want to have a prominent button for generating the quotes, which I position at the bottom right of the screen. And while the quotes are being generated, they need to be typed out in the form of an animation.</p>
 
 <br>
 
