@@ -24,4 +24,4 @@
 
 ## Week 5
 1 &nbsp;&nbsp;[Design Review]() <br>
-2 &nbsp;&nbsp;[Wrapping Up]() <br>
+2 &nbsp;&nbsp;[Wrapping Up](https://github.com/Marengd/kwoot/wiki/Week-5-Wrapping-Up) <br>
